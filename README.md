@@ -96,7 +96,9 @@ Turns your iPhone into a warm, gentle reading light, dimmer than iOS allows, wit
 
 <img src="https://www.joef.us/projects/igscrubber.png" width="100%" />
 
-Chrome extension that adds a draggable seek bar, 0.25x to 4x playback speed, and YouTube-style keyboard shortcuts to Instagram web videos and Reels. No data collection. [Source ↗](https://github.com/JoeFerrucci/instagram-video-scrub-extension)
+Chrome extension that adds a draggable seek bar, 0.25x to 4x playback speed, and YouTube-style keyboard shortcuts to Instagram web videos and Reels. No data collection.
+
+[Chrome Web Store ↗](https://chromewebstore.google.com/detail/instagram-video-scrubber/fepokinlkaljihkhiipokadejomclaag) &nbsp;·&nbsp; [Source ↗](https://github.com/JoeFerrucci/instagram-video-scrub-extension)
 
 `JavaScript` `Chrome Extension (MV3)` `Shadow DOM`
 
