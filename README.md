@@ -92,6 +92,19 @@ Turns your iPhone into a warm, gentle reading light, dimmer than iOS allows, wit
 <tr>
 <td width="50%" valign="top">
 
+**[Instagram Video Scrubber](https://chromewebstore.google.com/detail/instagram-video-scrubber/fepokinlkaljihkhiipokadejomclaag)** &nbsp; *(2026 - Present)*
+
+<img src="https://www.joef.us/projects/igscrubber.png" width="100%" />
+
+Chrome extension that adds a draggable seek bar, 0.25x to 4x playback speed, and YouTube-style keyboard shortcuts to Instagram web videos and Reels. No data collection.
+
+[Chrome Web Store ↗](https://chromewebstore.google.com/detail/instagram-video-scrubber/fepokinlkaljihkhiipokadejomclaag) &nbsp;·&nbsp; [Source ↗](https://github.com/JoeFerrucci/instagram-video-scrub-extension)
+
+`JavaScript` `Chrome Extension (MV3)` `Shadow DOM`
+
+</td>
+<td width="50%" valign="top">
+
 **[TrailMix](https://www.trailmix.club)** &nbsp; *(2024 - Present)*
 
 <img src="https://www.joef.us/projects/trailmix.png" width="100%" />
@@ -101,6 +114,8 @@ Real-time AI running coach for Apple Watch. Ask anything mid-run: it listens via
 `Swift` `SwiftUI` `watchOS` `HealthKit`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **[MultiController](https://apps.apple.com/us/app/multicontroller/id6740115662)** &nbsp; *(2024 - Present)*
@@ -112,8 +127,6 @@ One wrist. Every room. Instantly discovers every Roku TV and Sonos speaker on yo
 `Swift` `SwiftUI` `watchOS`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **[Hodu Coffee](https://www.hoducoffee.com)** &nbsp; *(2019 - Present)*
@@ -123,6 +136,8 @@ One wrist. Every room. Instantly discovers every Roku TV and Sonos speaker on yo
 Small roaster named after the Hebrew word for "give thanks." Single-origin Ethiopia, Colombia, and Guatemala, roasted Tuesday and Friday and shipped within the week. Born out of a closed door and a friend's gift, coffee as a quiet invitation to slow down.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **[F3 Nation](https://www.f3nation.com)** &nbsp; *(2020 - Present)*
@@ -130,6 +145,9 @@ Small roaster named after the Hebrew word for "give thanks." Single-origin Ethio
 <img src="https://www.joef.us/projects/f3nation.png" width="100%" />
 
 Free, peer-led men's fitness and leadership community. I lead an F3 region of 300+ men.
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>
